@@ -1,0 +1,7 @@
+# DistilBERT fine-tuning (notebooks/train_distilbert.ipynb), run on Google Colab with a T4 GPU
+# Versions as used in the Colab runtime for the reported results
+torch==2.14.1
+transformers==5.24.1
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6

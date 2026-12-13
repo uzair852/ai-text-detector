@@ -1,0 +1,210 @@
+================================================================================
+FILE: test_ood_set_gpt.csv
+================================================================================
+Rows: 1,562
+Columns: ['text', 'label', 'src']
+
+Label counts:
+label
+0    800
+1    762
+
+Unique 'src' values: 8
+Top 15 'src' values:
+src
+cnn_human          200
+cnn_gpt4           200
+dialogsum_gpt4     200
+imdb_human         200
+imdb_gpt4          200
+pubmed_human       200
+pubmed_gpt4        200
+dialogsum_human    162
+
+Text length (words) by label:
+       count   mean    std   min    10%    50%    90%    max
+label                                                       
+0      800.0  224.6  103.3   8.0   86.9  228.0  354.1  599.0
+1      762.0  232.1  144.4  29.0  104.0  164.0  437.0  986.0
+
+One example per label (first 200 characters):
+
+  label=0 | src=cnn_gpt4
+  A recent poll has found that 45 of Britons have lied about their spending habits to their partner, highlighting the issues surrounding financial transparency in relationships. The same study also disc...
+
+  label=1 | src=cnn_human
+  Honesty is key in any relationship - but almost half of us lie to our partners about our finances, a study has revealed. Forty-five per cent of Britons have lied about their earnings, spending, bills ...
+
+================================================================================
+FILE: test_ood_set_gpt_para.csv
+================================================================================
+Rows: 2,362
+Columns: ['text', 'label', 'src']
+
+Label counts:
+label
+0    1600
+1     762
+
+Unique 'src' values: 12
+Top 15 'src' values:
+src
+cnn_human_para          200
+cnn_gpt4_para           200
+dialogsum_human_para    200
+dialogsum_gpt4_para     200
+imdb_human_para         200
+imdb_gpt4_para          200
+pubmed_human_para       200
+pubmed_gpt4_para        200
+cnn_human               200
+imdb_human              200
+pubmed_human            200
+dialogsum_human         162
+
+Text length (words) by label:
+        count   mean    std   min    10%    50%    90%     max
+label                                                         
+0      1600.0  254.4  135.2  27.0  114.0  225.0  452.1  1130.0
+1       762.0  232.1  144.4  29.0  104.0  164.0  437.0   986.0
+
+One example per label (first 200 characters):
+
+  label=0 | src=cnn_human_para
+  According to a study, almost 50 of people deceive their partners about their financial situation despite the fact that honesty plays a crucial role in any relationship. Approximately 45 of British peo...
+
+  label=1 | src=cnn_human
+  Honesty is key in any relationship - but almost half of us lie to our partners about our finances, a study has revealed. Forty-five per cent of Britons have lied about their earnings, spending, bills ...
+
+================================================================================
+FILE: test.csv
+================================================================================
+Rows: 56,819
+Columns: ['text', 'label', 'src']
+
+Label counts:
+label
+1    28741
+0    28078
+
+Unique 'src' values: 322
+Top 15 'src' values:
+src
+hswag_human                                   3292
+xsum_human                                    3283
+roct_human                                    3275
+eli5_human                                    3156
+wp_human                                      3099
+yelp_human                                    2652
+sci_gen_human                                 2538
+tldr_human                                    2535
+squad_human                                   2508
+cmv_human                                     2403
+eli5_machine_continuation_flan_t5_base         100
+eli5_machine_specified_text-davinci-003        100
+eli5_machine_continuation_t0_11b               100
+eli5_machine_continuation_text-davinci-003     100
+eli5_machine_continuation_flan_t5_xl           100
+
+Text length (words) by label:
+         count   mean    std  min   10%    50%    90%      max
+label                                                         
+0      28078.0  220.4  240.2  6.0  36.0  114.0  677.0   1551.0
+1      28741.0  204.6  266.9  6.0  30.0  115.0  492.0  10129.0
+
+One example per label (first 200 characters):
+
+  label=0 | src=cmv_machine_continuation_t0_11b
+  Little disclaimer: this deals with US laws and procedures so I apologize if anyone outside the US isn't able to contribute, except to tell me how great it is having this blog is now a book...
+
+  label=1 | src=cmv_human
+  Little disclaimer: this deals with US laws and procedures so I apologize if anyone outside the US isn't able to contribute, except to tell me how great it is having this in their own country. Last Sun...
+
+================================================================================
+FILE: valid.csv
+================================================================================
+Rows: 56,792
+Columns: ['text', 'label', 'src']
+
+Label counts:
+label
+1    28799
+0    27993
+
+Unique 'src' values: 322
+Top 15 'src' values:
+src
+hswag_human                                   3288
+roct_human                                    3284
+xsum_human                                    3274
+eli5_human                                    3146
+wp_human                                      3133
+yelp_human                                    2657
+sci_gen_human                                 2531
+tldr_human                                    2526
+squad_human                                   2524
+cmv_human                                     2436
+eli5_machine_specified_text-davinci-003        100
+eli5_machine_specified_gpt-3.5-trubo           100
+eli5_machine_topical_text-davinci-003          100
+eli5_machine_topical_gpt-3.5-trubo             100
+xsum_machine_continuation_text-davinci-003     100
+
+Text length (words) by label:
+         count   mean    std  min   10%    50%    90%     max
+label                                                        
+0      27993.0  222.3  241.5  6.0  36.0  115.0  682.8  1044.0
+1      28799.0  206.1  274.0  6.0  30.0  115.0  498.0  6243.0
+
+One example per label (first 200 characters):
+
+  label=0 | src=cmv_machine_continuation_t0_11b
+  In much the same way as drugs, prostitution, gambling, or other "victimless" crimes, dog fighting is going to happen irrespective of the law. Legalization would lead to increased tax revenue, dog figh...
+
+  label=1 | src=cmv_human
+  In much the same way as drugs, prostitution, gambling, or other "victimless" crimes, dog fighting is going to happen irrespective of the law. Legalization would lead to increased tax revenue, less org...
+
+================================================================================
+FILE: train.csv
+================================================================================
+Rows: 319,071
+Columns: ['text', 'label', 'src']
+
+Label counts:
+label
+0    225753
+1     93318
+
+Unique 'src' values: 322
+Top 15 'src' values:
+src
+yelp_human                                 31827
+eli5_human                                 16706
+squad_human                                15820
+wp_human                                    6356
+xsum_human                                  4708
+sci_gen_human                               4436
+cmv_human                                   4223
+roct_human                                  3287
+hswag_human                                 3129
+tldr_human                                  2826
+xsum_machine_continuation_t0_3b              800
+xsum_machine_specified_gpt-3.5-trubo         800
+xsum_machine_continuation_gpt-3.5-trubo      800
+xsum_machine_topical_gpt-3.5-trubo           800
+wp_machine_topical_text-davinci-003          800
+
+Text length (words) by label:
+          count   mean    std  min   10%    50%    90%      max
+label                                                          
+0      225753.0  217.9  238.6  6.0  36.0  112.0  672.0   1770.0
+1       93318.0  195.9  253.2  6.0  35.0  121.0  429.0  10090.0
+
+One example per label (first 200 characters):
+
+  label=0 | src=cmv_machine_continuation_t0_11b
+  White girls very rarely date Asian men. Even in Asia white men are much more popular than Asian men. Even though an Asian guy may have a preference for white Asian men are not very popular among white...
+
+  label=1 | src=cmv_human
+  White girls very rarely date Asian men. Even in Asia white men are much more popular than Asian men. Even though an Asian guy may have a preference for white girls he doesn't have much of a chance wit...
+

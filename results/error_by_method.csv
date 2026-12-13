@@ -1,0 +1,7 @@
+model,method,n,recall_ai
+tfidf_lr,continuation,24226,0.6843061173945348
+tfidf_lr,specified,1892,0.8345665961945031
+tfidf_lr,topical,1960,0.8846938775510204
+distilbert,continuation,24226,0.9587633121439776
+distilbert,specified,1892,0.9587737843551797
+distilbert,topical,1960,0.9785714285714285

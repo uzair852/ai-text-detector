@@ -1,0 +1,18 @@
+# Data (re-download with: python src/download_data.py && python src/prepare_data.py)
+data/
+
+# Trained models (too large for GitHub)
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
